@@ -1,0 +1,13 @@
+# Regenerable RAG artifacts — rebuilt from data/rag_docs/ via:
+#   python -m story_video_pipeline.rag ingest
+data/chroma_rag/
+temp/
+
+# Python build / cache artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/

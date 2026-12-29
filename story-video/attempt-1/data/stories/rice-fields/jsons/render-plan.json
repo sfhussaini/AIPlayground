@@ -1,0 +1,119 @@
+[
+  {
+    "render_unit_id": "ru-shot-01-01",
+    "shot_id": "shot-01-01",
+    "order": 1,
+    "duration": 8,
+    "mode": "text",
+    "continuity_anchor": null,
+    "character_wardrobe_refs": [
+      {
+        "character_id": "char-ananya",
+        "wardrobe_description": "Ananya wears no clothing, working nude in the open rice field; her body carries dry soil dust and water stains from the paddy, hair tied back loosely.",
+        "wardrobe_asset_ids": []
+      }
+    ],
+    "reference_inputs": [
+      {
+        "asset_id": "loc-rice-fields",
+        "role": "location",
+        "character_id": null
+      },
+      {
+        "asset_id": "default-realistic",
+        "role": "style",
+        "character_id": null
+      },
+      {
+        "asset_id": "char-ananya",
+        "role": "character_identity",
+        "character_id": "char-ananya"
+      },
+      {
+        "asset_id": "char-ananya",
+        "role": "wardrobe",
+        "character_id": "char-ananya"
+      }
+    ],
+    "effective_duration_seconds": 8.0,
+    "prompt_ref": "h3-prompts.json#ru-shot-01-01"
+  },
+  {
+    "render_unit_id": "ru-shot-02-01",
+    "shot_id": "shot-02-01",
+    "order": 2,
+    "duration": 8,
+    "mode": "text",
+    "continuity_anchor": null,
+    "character_wardrobe_refs": [
+      {
+        "character_id": "char-ananya",
+        "wardrobe_description": "Ananya wears no clothing at home; her body still carries rice-field mud and water marks from the day's work, hair loose.",
+        "wardrobe_asset_ids": []
+      }
+    ],
+    "reference_inputs": [
+      {
+        "asset_id": "loc-house",
+        "role": "location",
+        "character_id": null
+      },
+      {
+        "asset_id": "default-realistic",
+        "role": "style",
+        "character_id": null
+      },
+      {
+        "asset_id": "char-ananya",
+        "role": "character_identity",
+        "character_id": "char-ananya"
+      },
+      {
+        "asset_id": "char-ananya",
+        "role": "wardrobe",
+        "character_id": "char-ananya"
+      }
+    ],
+    "effective_duration_seconds": 8.0,
+    "prompt_ref": "h3-prompts.json#ru-shot-02-01"
+  },
+  {
+    "render_unit_id": "ru-shot-03-01",
+    "shot_id": "shot-03-01",
+    "order": 3,
+    "duration": 8,
+    "mode": "text",
+    "continuity_anchor": null,
+    "character_wardrobe_refs": [
+      {
+        "character_id": "char-ananya",
+        "wardrobe_description": "Ananya wears no clothing, working nude in the rice field; her body carries drying field mud and sweat, hair tied back loosely.",
+        "wardrobe_asset_ids": []
+      }
+    ],
+    "reference_inputs": [
+      {
+        "asset_id": "loc-rice-fields",
+        "role": "location",
+        "character_id": null
+      },
+      {
+        "asset_id": "default-realistic",
+        "role": "style",
+        "character_id": null
+      },
+      {
+        "asset_id": "char-ananya",
+        "role": "character_identity",
+        "character_id": "char-ananya"
+      },
+      {
+        "asset_id": "char-ananya",
+        "role": "wardrobe",
+        "character_id": "char-ananya"
+      }
+    ],
+    "effective_duration_seconds": 8.0,
+    "prompt_ref": "h3-prompts.json#ru-shot-03-01"
+  }
+]

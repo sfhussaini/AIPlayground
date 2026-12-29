@@ -1,0 +1,152 @@
+[
+  {
+    "coverage_segment_id": "seg-01-scene-01-rice-fields",
+    "scene_id": "scene-01-rice-fields",
+    "location_id": "loc-rice-fields",
+    "time": "daytime",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-01-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-01-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-01-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-rice-fields",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-ananya",
+            "role": "character_identity",
+            "character_id": "char-ananya"
+          },
+          {
+            "asset_id": "char-ananya",
+            "role": "wardrobe",
+            "character_id": "char-ananya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-02-scene-02-house",
+    "scene_id": "scene-02-house",
+    "location_id": "loc-house",
+    "time": "daytime",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-02-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-02-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-02-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-house",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-ananya",
+            "role": "character_identity",
+            "character_id": "char-ananya"
+          },
+          {
+            "asset_id": "char-ananya",
+            "role": "wardrobe",
+            "character_id": "char-ananya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-03-scene-03-rice-fields",
+    "scene_id": "scene-03-rice-fields",
+    "location_id": "loc-rice-fields",
+    "time": "later-daytime",
+    "continuity_ref": "default-realistic; ASSUMPTION: time label 'later-daytime' inferred as same working day after the meal, no explicit time given in text",
+    "beats": [
+      "beat-03-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-03-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-03-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-rice-fields",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-ananya",
+            "role": "character_identity",
+            "character_id": "char-ananya"
+          },
+          {
+            "asset_id": "char-ananya",
+            "role": "wardrobe",
+            "character_id": "char-ananya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  }
+]

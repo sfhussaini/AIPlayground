@@ -1,0 +1,59 @@
+[
+  {
+    "scene_id": "scene-01-rice-fields",
+    "order": 1,
+    "location_id": "loc-rice-fields",
+    "time": "daytime",
+    "location_overrides": {
+      "time_of_day": "daytime",
+      "weather": null,
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-ananya"
+    ],
+    "purpose": "Ananya is working in the rice fields.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-01-01"
+    ]
+  },
+  {
+    "scene_id": "scene-02-house",
+    "order": 2,
+    "location_id": "loc-house",
+    "time": "daytime",
+    "location_overrides": {
+      "time_of_day": "daytime",
+      "weather": null,
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-ananya"
+    ],
+    "purpose": "Ananya becomes hungry, goes home, and eats a full meal.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-02-01"
+    ]
+  },
+  {
+    "scene_id": "scene-03-rice-fields",
+    "order": 3,
+    "location_id": "loc-rice-fields",
+    "time": "later-daytime",
+    "location_overrides": {
+      "time_of_day": "later-daytime",
+      "weather": null,
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-ananya"
+    ],
+    "purpose": "Ananya returns to the rice fields after eating and resumes working.",
+    "continuity_ref": "default-realistic; ASSUMPTION: time label 'later-daytime' inferred as same working day after the meal, no explicit time given in text",
+    "beats": [
+      "beat-03-01"
+    ]
+  }
+]

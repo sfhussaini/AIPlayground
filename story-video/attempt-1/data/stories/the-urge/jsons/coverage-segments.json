@@ -1,0 +1,402 @@
+[
+  {
+    "coverage_segment_id": "seg-01-scene-01-paddy",
+    "scene_id": "scene-01-paddy",
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-01-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-01-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-01-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-rice-paddies",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-02-scene-02-the-urge",
+    "scene_id": "scene-02-the-urge",
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-02-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-02-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-02-01"
+        ],
+        "shot_type": "medium",
+        "camera": {
+          "setup": "medium framing on subject action",
+          "angle": "eye-level",
+          "movement": "subtle natural follow",
+          "lens": "normal"
+        },
+        "duration_band": 15,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-rice-paddies",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-03-scene-03-the-run",
+    "scene_id": "scene-03-the-run",
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-03-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-03-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-03-01"
+        ],
+        "shot_type": "establishing",
+        "camera": {
+          "setup": "wide establishing framing of location",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-rice-paddies",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-04-scene-04-the-river",
+    "scene_id": "scene-04-the-river",
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-04-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-04-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-04-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 15,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-riverbank",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-05-scene-05-second-phase",
+    "scene_id": "scene-05-second-phase",
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-05-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-05-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-05-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 15,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-riverbank",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-06-scene-06-washing",
+    "scene_id": "scene-06-washing",
+    "location_id": "loc-river",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-06-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-06-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-06-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-river",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-07-scene-07-dressing",
+    "scene_id": "scene-07-dressing",
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-07-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-07-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-07-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-riverbank",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  },
+  {
+    "coverage_segment_id": "seg-08-scene-08-back-to-work",
+    "scene_id": "scene-08-back-to-work",
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-08-01"
+    ],
+    "shot_specs": [
+      {
+        "shot_id": "shot-08-01",
+        "order": 1,
+        "covered_beats": [
+          "beat-08-01"
+        ],
+        "shot_type": "wide",
+        "camera": {
+          "setup": "wide framing showing subject in environment",
+          "angle": "eye-level",
+          "movement": "slow static hold",
+          "lens": "wide"
+        },
+        "duration_band": 8,
+        "reference_inputs": [
+          {
+            "asset_id": "loc-rice-paddies",
+            "role": "location",
+            "character_id": null
+          },
+          {
+            "asset_id": "default-realistic",
+            "role": "style",
+            "character_id": null
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "character_identity",
+            "character_id": "char-kavya"
+          },
+          {
+            "asset_id": "char-kavya",
+            "role": "wardrobe",
+            "character_id": "char-kavya"
+          }
+        ],
+        "conform_flag": null
+      }
+    ]
+  }
+]

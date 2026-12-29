@@ -1,0 +1,154 @@
+[
+  {
+    "scene_id": "scene-01-paddy",
+    "order": 1,
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": "hazy morning mist; sky steel-colored, sun not yet risen",
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "Kavya plants rice seedlings on her hands and knees at the head of the row in the flooded field before sunrise.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-01-01"
+    ]
+  },
+  {
+    "scene_id": "scene-02-the-urge",
+    "order": 2,
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": null,
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "Kavya stops mid-row, recognizes the bladder pressure of a long day of fieldwork, finishes the row, stands, and looks toward the bamboo screen before walking off.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-02-01"
+    ]
+  },
+  {
+    "scene_id": "scene-03-the-run",
+    "order": 3,
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": null,
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "Kavya walks quickly through the flooded rows, crosses the bund onto the cart-track, and ducks behind the bamboo screen onto dry, soft ground.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-03-01"
+    ]
+  },
+  {
+    "scene_id": "scene-04-the-river",
+    "order": 4,
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": "no wind this morning",
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "Kavya squats on the riverbank clearing and relieves herself while the river is visible between the stems.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-04-01"
+    ]
+  },
+  {
+    "scene_id": "scene-05-second-phase",
+    "order": 5,
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": null,
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "A second wave of bodily release comes while Kavya is still squatting on the bank; she does not fight it and keeps talking to herself.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-05-01"
+    ]
+  },
+  {
+    "scene_id": "scene-06-washing",
+    "order": 6,
+    "location_id": "loc-river",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": "cold after a night",
+      "set_dressing": "banana leaf for drying hands"
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "Kavya rises to a crouch, goes to the river's edge, and washes her hands and herself with cold river water, drying her hands on a banana leaf.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-06-01"
+    ]
+  },
+  {
+    "scene_id": "scene-07-dressing",
+    "order": 7,
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": null,
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "Kavya comes back up the bank, dresses, re-braids her hair, checks her reflection in the river, and walks out onto the cart-track.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-07-01"
+    ]
+  },
+  {
+    "scene_id": "scene-08-back-to-work",
+    "order": 8,
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "location_overrides": {
+      "time_of_day": "dawn",
+      "weather": "cold morning",
+      "set_dressing": null
+    },
+    "characters_present": [
+      "char-kavya"
+    ],
+    "purpose": "Kavya returns to the field, kneels at the head of the row, and resumes planting seedlings straight.",
+    "continuity_ref": "default-realistic",
+    "beats": [
+      "beat-08-01"
+    ]
+  }
+]

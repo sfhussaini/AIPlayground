@@ -1,0 +1,317 @@
+[
+  {
+    "beat_id": "beat-01-01",
+    "scene_id": "scene-01-paddy",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Kavya works on her hands and knees at the head of the row in the flooded field, pushing a clump of green rice seedling into the mud, straightening it and pressing it down; her ankles are leech-dark from the knee-deep water.",
+    "speaker": null,
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "working",
+      "planting",
+      "kneeling",
+      "paddy"
+    ],
+    "action_phase": "action",
+    "dialogue": "The seedlings go in straight. Bent ones grow bent. Bent rows grow bent rice.",
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Pale indigo cotton salwar suit with a marigold border, the kurti gathered into a knot at her back and the salwar tied up above her waist so it stays clear of the water; a long dark braid wrapped in a rubber band and a thin dark scarf at her hairline; bare feet and ankles darkened by leeches in the flood water; a set of Hyderabad-sent lace bra and satin briefs worn underneath.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "braid",
+          "scarf",
+          "bare-feet",
+          "underwear"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-02-01",
+    "scene_id": "scene-02-the-urge",
+    "order": 1,
+    "beat_type": "dialogue",
+    "description": "Kavya stops mid-row and recognizes the bladder pressure that comes with a full day of holding it while she works; she keeps pressing seedlings down but her head tilts toward the sun, she finishes the row and pushes the last seedling straight, then stands so the water drips off her knees and ankles in long threads and looks toward the bamboo screen before walking off.",
+    "speaker": "char-kavya",
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "working",
+      "planting",
+      "standing",
+      "walking",
+      "holding-in"
+    ],
+    "action_phase": "action",
+    "dialogue": "The village toilet is a quarter mile through mud. The mud is ankle-deep. I'll get covered up to the knee and the malus will laugh. It's not embarrassing. It's a body function. Aunt Sarojini did it every day when she was pregnant. What am I doing that is special?",
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Pale indigo cotton salwar suit with a marigold border, kurti knotted at her back and salwar tied up above the waist clear of the water; long dark braid wrapped in a rubber band, thin dark scarf at her hairline; bare feet and leech-dark ankles; mud-stained lower legs and knees above the waterline.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "braid",
+          "scarf",
+          "bare-feet",
+          "mud-stained"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-03-01",
+    "scene_id": "scene-03-the-run",
+    "order": 1,
+    "beat_type": "transition",
+    "description": "Kavya goes fast through the flooded field, mud up to her ankles and the salwar hems darkening with water as the seedling rows slide past her; she crosses the bund, steps onto the dirt cart-track, and ducks behind the screen of bamboo and banana stems onto dry, soft ground.",
+    "speaker": null,
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "walking",
+      "wading",
+      "crossing-bund",
+      "hiding",
+      "arriving"
+    ],
+    "action_phase": "setup",
+    "dialogue": null,
+    "location_id": "loc-bamboo-screen",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Pale indigo cotton salwar suit with a marigold border, the kurti pulled up and gathered into a knot at her waist and the salwar pushed down around her hips so her hips, thighs and lower body are bare; the long braid loosened and unbound; bare feet stepping onto dry, soft ground.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "kurti-knotted",
+          "salwar-down",
+          "loose-hair",
+          "bare-feet",
+          "bare-thighs"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-04-01",
+    "scene_id": "scene-04-the-river",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Kavya squats on the riverbank clearing with heels together and thighs high, the water at the river's edge just visible between the bamboo and banana stems, and releases while talking low and calm; her shoulders come down and she exhales long as the pressure she has carried since 4 a.m. leaves her body.",
+    "speaker": "char-kavya",
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "squatting",
+      "relieving",
+      "riverbank",
+      "exhaling",
+      "relief"
+    ],
+    "action_phase": "payoff",
+    "dialogue": "The river does this. The river takes it and carries it downstream. Everything we put in, the river takes. God, that's it. That's the whole point of it.",
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Kurti knotted at her waist and salwar pushed down around her hips, leaving her hips, thighs and lower body bare against the dry soft bank; the lace of the bra peeks at the edge of the cotton; hair loose from the braid; bare feet and ankles.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "kurti-knotted",
+          "salwar-down",
+          "loose-hair",
+          "bare-feet",
+          "bare-thighs"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-05-01",
+    "scene_id": "scene-05-second-phase",
+    "order": 1,
+    "beat_type": "action",
+    "description": "A second wave of bodily release comes while Kavya is still squatting on the bank; she shifts her hips and lets go without fighting it, the soft bank receiving it without comment, and keeps talking to herself.",
+    "speaker": "char-kavya",
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "squatting",
+      "relieving",
+      "riverbank",
+      "settling"
+    ],
+    "action_phase": "payoff",
+    "dialogue": "Now I'm defecating. In the morning. In the bamboo. Like everyone in this village does. The body does what it has to do. You don't get to negotiate with it. You just do what it says and you get up after.",
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Kurti knotted at her waist and salwar pushed down around her hips, hips, thighs and lower body bare on the dry soft bank; hair loose from the braid; bare feet and ankles.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "kurti-knotted",
+          "salwar-down",
+          "loose-hair",
+          "bare-feet",
+          "bare-thighs"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-06-01",
+    "scene_id": "scene-06-washing",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Kavya rises to a crouch and goes to the water's edge, scoops cold river water in both hands, washes her hands first and then herself with methodical attention, and dries her hands on a banana leaf.",
+    "speaker": "char-kavya",
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "crouching",
+      "washing",
+      "river",
+      "cleaning",
+      "drying-hands"
+    ],
+    "action_phase": "action",
+    "dialogue": "You wash what you have to wash. No one claps for it. You just do it.",
+    "location_id": "loc-river",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Kurti still knotted at her waist and salwar pushed down around her hips, lower body bare and wet from the cold river water; hair loose from the braid; bare feet; a banana leaf held in her hands for drying.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "kurti-knotted",
+          "salwar-down",
+          "loose-hair",
+          "bare-feet",
+          "wet",
+          "banana-leaf"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-07-01",
+    "scene_id": "scene-07-dressing",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Kavya comes back up the bank, pulls the kurti down and smooths it, ties the salwar flat so the mud-stained hems are hidden again by cotton, re-braids her hair and wraps it in the rubber band, checks her reflection in the river's mirror-bright surface and grins at it, straightens the scarf at her hairline, and walks out of the bamboo screen onto the cart-track.",
+    "speaker": null,
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "dressing",
+      "braiding",
+      "checking-reflection",
+      "walking",
+      "leaving"
+    ],
+    "action_phase": "settle",
+    "dialogue": null,
+    "location_id": "loc-riverbank",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Bare below the waist at the start, with the kurti knotted at her waist and the salwar pushed down around her hips; ends wearing the pale indigo cotton salwar suit with marigold border, kurti pulled down and smoothed, salwar tied flat, a long dark braid re-wrapped in a rubber band, and a thin dark scarf at her hairline.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "dressed",
+          "braid",
+          "rubber-band",
+          "scarf"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-08-01",
+    "scene_id": "scene-08-back-to-work",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Kavya returns to the field, kneels back down at the head of the row and takes a seedling, pushing it straight into the mud; the rows are still straight, the water still glass, the morning still cold.",
+    "speaker": "char-kavya",
+    "characters_present": [
+      "char-kavya"
+    ],
+    "action_tags": [
+      "working",
+      "planting",
+      "kneeling",
+      "paddy"
+    ],
+    "action_phase": "action",
+    "dialogue": "Straight rows. Bent rows grow bent rice. Everything else is just a body.",
+    "location_id": "loc-rice-paddies",
+    "time": "dawn",
+    "character_wardrobe": [
+      {
+        "character_id": "char-kavya",
+        "wardrobe_description": "Pale indigo cotton salwar suit with a marigold border, kurti gathered into a knot at her back and salwar tied up above the waist clear of the water; long dark braid wrapped in a rubber band, thin dark scarf at her hairline; bare feet and ankles in the flood water; mud-stained lower legs and knees.",
+        "wardrobe_tags": [
+          "salwar-suit",
+          "cotton",
+          "indigo",
+          "marigold-border",
+          "braid",
+          "rubber-band",
+          "scarf",
+          "bare-feet",
+          "mud-stained"
+        ],
+        "reference_assets": []
+      }
+    ]
+  }
+]

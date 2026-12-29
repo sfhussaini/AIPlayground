@@ -1,0 +1,78 @@
+{
+  "story_id": "the-urge",
+  "title": "The Urge",
+  "logline": "A twenty-three-year-old village woman named Kavya works knee-deep in a Telangana rice paddy at dawn, feels the bladder pressure of a long day of fieldwork, and walks off the row to relieve herself in secret behind a bamboo screen on the riverbank.",
+  "characters": [
+    {
+      "character_id": "char-kavya",
+      "name": "Kavya",
+      "description": "A twenty-three-year-old Indian woman from a farming village; fair-skinned with wheat-toned, delicate features and dark hair falling to her mid-back, and a thin scar across her right knee from a childhood fall. She narrates her own work and her own body out loud to herself, matter-of-factly and without embarrassment, treating bodily functions as ordinary.",
+      "reference_assets": []
+    },
+    {
+      "character_id": "char-aunt-sarojini",
+      "name": "Aunt Sarojini",
+      "description": "A village aunt referenced only in Kavya's dialogue as the everyday example of a woman who used the riverbank; she is never present on screen.",
+      "reference_assets": []
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "loc-rice-paddies",
+      "name": "Rice Paddies",
+      "description": "An open, mud-dammed agricultural field of knee-deep water on the edge of the Godavari basin in Telangana, planted with green rice seedlings in orderly rows that run its full length.",
+      "reference_assets": [],
+      "notes": ""
+    },
+    {
+      "location_id": "loc-cart-track",
+      "name": "Cart Track",
+      "description": "A dirt cart-track running along the bund at the left edge of the rice paddies; the route that connects the field to the bamboo screen and the riverbank.",
+      "reference_assets": [],
+      "notes": ""
+    },
+    {
+      "location_id": "loc-bamboo-screen",
+      "name": "Bamboo Screen",
+      "description": "A thin screen of bamboo and banana stems standing behind the cart-track, hiding a slip of riverbank from the track; the ground behind it is dry and soft.",
+      "reference_assets": [],
+      "notes": ""
+    },
+    {
+      "location_id": "loc-riverbank",
+      "name": "Riverbank Clearing",
+      "description": "A small clearing on a slip of riverbank, roughly twelve meters from the cart-track, angled away from the river but angled enough to be seen from the track; bordered by bamboo and banana stems.",
+      "reference_assets": [],
+      "notes": "The known village spot for private relief; its visibility from the track is a stable, place-level property."
+    },
+    {
+      "location_id": "loc-river",
+      "name": "River",
+      "description": "The river running past the riverbank clearing; cold after a night, clean, with a mirror-bright surface at the water's edge.",
+      "reference_assets": [],
+      "notes": ""
+    },
+    {
+      "location_id": "loc-village",
+      "name": "Distant Village",
+      "description": "A village visible only as a hazy, heron-shaped silhouette in the far mist beyond the paddies.",
+      "reference_assets": [],
+      "notes": "Never entered; visible only as a distant shape."
+    }
+  ],
+  "continuity": {
+    "style_id": "default-realistic",
+    "visual_style": "Grounded naturalistic realism with a muted early-morning rural palette, soft hazy mist, and an unposed, observational tone; adult subject matter handled tastefully and unashamedly.",
+    "world_notes": "ASSUMPTION: Contemporary rural Telangana setting inferred from everyday farm labor and modern references (a set of underwear sent from Hyderabad); no period markers appear in the text. ASSUMPTION: The story text repeatedly references an unseen observer ('the camera') as a meta-narrative device; it is not treated as a character or location and does not affect continuity. Aunt Sarojini and Kavya's unnamed sister are named or referenced only in dialogue and never appear on screen."
+  },
+  "scenes": [
+    "scene-01-paddy",
+    "scene-02-the-urge",
+    "scene-03-the-run",
+    "scene-04-the-river",
+    "scene-05-second-phase",
+    "scene-06-washing",
+    "scene-07-dressing",
+    "scene-08-back-to-work"
+  ]
+}
