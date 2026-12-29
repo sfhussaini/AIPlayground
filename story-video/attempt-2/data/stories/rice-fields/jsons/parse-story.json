@@ -1,0 +1,39 @@
+{
+  "story_id": "rice-fields",
+  "title": "Rice Fields",
+  "logline": "Ananya works in rice fields, goes home to eat when she gets hungry, then returns to the fields and resumes working.",
+  "characters": [
+    {
+      "character_id": "char-ananya",
+      "name": "Ananya",
+      "description": "An adult farm worker who tends rice fields and moves between fieldwork and home based on practical needs.",
+      "reference_assets": []
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "loc-rice-fields",
+      "name": "Rice Fields",
+      "description": "An open agricultural field of rice plants where manual farm work is done.",
+      "reference_assets": [],
+      "notes": ""
+    },
+    {
+      "location_id": "loc-house",
+      "name": "House",
+      "description": "Ananya's home, where she goes to eat.",
+      "reference_assets": [],
+      "notes": ""
+    }
+  ],
+  "continuity": {
+    "style_id": "default-realistic",
+    "visual_style": "Grounded realistic rural drama, natural light, simple everyday tone.",
+    "world_notes": "ASSUMPTION: Contemporary rural setting inferred from everyday farm labor and no period indicators in the text."
+  },
+  "scenes": [
+    "scene-01-rice-fields",
+    "scene-02-house",
+    "scene-03-rice-fields"
+  ]
+}

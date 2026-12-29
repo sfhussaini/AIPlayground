@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "story-video-pipeline"
+version = "0.1.0"
+description = "Story-to-video pipeline built on the Locus agent SDK, with a ChromaDB-backed action+outfit RAG store."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "locus-sdk[openai]>=6.13.1",
+    "pydantic>=2.7",
+    "chromadb>=1.0",
+    "pyyaml>=6.0",
+    # chromadb 1.5.x's bundled ONNX MiniLM embedding function calls
+    # tokenizer.enable_truncation(), removed in tokenizers 1.x - keep below 1.0.
+    "tokenizers>=0.13.2,<1.0",
+]
+
+[project.scripts]
+story-video-pipeline = "story_video_pipeline.cli:main"
+story-video-rag = "story_video_pipeline.rag.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

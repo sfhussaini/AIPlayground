@@ -1,0 +1,4 @@
+# Dependencies are declared in pyproject.toml. Install the project (editable)
+# together with them:
+#   pip install -e .
+-e .

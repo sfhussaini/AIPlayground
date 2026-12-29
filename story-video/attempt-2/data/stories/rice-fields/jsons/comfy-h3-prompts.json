@@ -1,0 +1,16 @@
+{
+  "shots": [
+    {
+      "duration": 8,
+      "h3_prompt": "integrated_multimodal_description:\n[Shot 1] Grounded realistic rural drama under natural daytime light, an open agricultural field of rice plants where manual farm work is done. A wide eye-level frame shows <Subject 1> standing among rows of green rice stalks in shallow water, her nude body dusted with dry field soil and water stains, dark hair tied back loosely. From this starting position she bends forward at the waist and reaches both hands into the waterlogged ground, parting rice stalks and tending the crop by hand. She works along the row, lifts a bundle of stalks, and ties them together with practiced motions, her shoulders and bare skin shifting with each movement. The camera holds a static shot.\n\noverall_soundscape:\nShallow water lapping around her bare feet, the soft rustle of rice stalks brushing together, and steady splashes as her hands work the mud.\n\nnon_diegetic_music:\nN/A"
+    },
+    {
+      "duration": 8,
+      "h3_prompt": "integrated_multimodal_description:\n[Shot 1] Grounded realistic rural drama, natural daytime light, Ananya's simple home interior with a low wooden table and a floor mat laid for eating. A wide eye-level frame shows <Subject 1> fully nude, her lean muscular body bearing rice-field mud and water marks from the day's work, dark hair falling loose past her shoulders, standing barefoot inside the house. She moves toward the table, sits down on the floor mat, and reaches for a bowl of rice and a small dish of vegetables placed before her. She picks up food with her hands, brings it to her mouth, and eats steadily, her mud-streaked skin catching the daylight filtering through the doorway. The camera holds a static shot.\n\noverall_soundscape:\nThe soft thud of bare feet on an earthen floor, the rustle of a floor mat as she sits down, the quiet sound of hands picking up and handling food, and the steady rhythm of chewing.\n\nnon_diegetic_music:\nN/A"
+    },
+    {
+      "duration": 8,
+      "h3_prompt": "integrated_multimodal_description:\n[Shot 1] Grounded realistic rural drama, natural later-daytime light, an open agricultural field of rice plants where manual farm work is done. A wide eye-level frame shows <Subject 1> among rows of green rice plants in shallow water, her fully nude body marked with drying field mud and a sheen of sweat, dark hair tied back loosely, bare feet sunk in the paddy soil. She walks forward through the rows with purpose, then bends at the waist and reaches both hands into the waterlogged ground, parting rice stalks and tending the crop by hand. She shifts her weight from foot to foot, lifts a handful of mud, and presses seedlings into the soft ground, her shoulders and bare back flexing with each deliberate motion. The camera holds a static shot.\n\noverall_soundscape:\nShallow water lapping around her bare feet, the soft rustle of rice stalks brushing together in warm air, steady splashes as her hands work the mud, and controlled labored breathing from physical exertion.\n\nnon_diegetic_music:\nN/A"
+    }
+  ]
+}

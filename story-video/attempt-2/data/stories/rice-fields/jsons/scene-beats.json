@@ -1,0 +1,106 @@
+[
+  {
+    "beat_id": "beat-01-01",
+    "scene_id": "scene-01-rice-fields",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Ananya works among the rice plants in the open paddy under daytime light, bending to tend and tie the stalks by hand; she is nude, her skin dusted with dry field soil and water stains from the paddy.",
+    "speaker": null,
+    "characters_present": [
+      "char-ananya"
+    ],
+    "action_tags": [
+      "working",
+      "rice-field",
+      "manual-labor"
+    ],
+    "action_phase": "action",
+    "dialogue": null,
+    "location_id": "loc-rice-fields",
+    "time": "daytime",
+    "character_wardrobe": [
+      {
+        "character_id": "char-ananya",
+        "wardrobe_description": "Ananya wears no clothing, working nude in the open rice field; her body carries dry soil dust and water stains from the paddy, hair tied back loosely.",
+        "wardrobe_tags": [
+          "nudity",
+          "full-nudity",
+          "rural",
+          "field-work",
+          "mud-stained"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-02-01",
+    "scene_id": "scene-02-house",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Ananya, feeling hungry, walks from the fields to her house and eats a full meal at home; she is nude, her body still carrying rice-field mud and water marks from the day's work.",
+    "speaker": null,
+    "characters_present": [
+      "char-ananya"
+    ],
+    "action_tags": [
+      "hungry",
+      "walking",
+      "arrival",
+      "eating",
+      "meal"
+    ],
+    "action_phase": "payoff",
+    "dialogue": null,
+    "location_id": "loc-house",
+    "time": "daytime",
+    "character_wardrobe": [
+      {
+        "character_id": "char-ananya",
+        "wardrobe_description": "Ananya wears no clothing at home; her body still carries rice-field mud and water marks from the day's work, hair loose.",
+        "wardrobe_tags": [
+          "nudity",
+          "full-nudity",
+          "home",
+          "rural"
+        ],
+        "reference_assets": []
+      }
+    ]
+  },
+  {
+    "beat_id": "beat-03-01",
+    "scene_id": "scene-03-rice-fields",
+    "order": 1,
+    "beat_type": "action",
+    "description": "Ananya returns to the rice fields in later daytime light and resumes working among the rice plants; she is nude, her skin drying with field mud and sweat.",
+    "speaker": null,
+    "characters_present": [
+      "char-ananya"
+    ],
+    "action_tags": [
+      "return",
+      "working",
+      "rice-field",
+      "manual-labor"
+    ],
+    "action_phase": "action",
+    "dialogue": null,
+    "location_id": "loc-rice-fields",
+    "time": "later-daytime",
+    "character_wardrobe": [
+      {
+        "character_id": "char-ananya",
+        "wardrobe_description": "Ananya wears no clothing, working nude in the rice field; her body carries drying field mud and sweat, hair tied back loosely.",
+        "wardrobe_tags": [
+          "nudity",
+          "full-nudity",
+          "rural",
+          "field-work",
+          "mud-stained"
+        ],
+        "reference_assets": []
+      }
+    ]
+  }
+]

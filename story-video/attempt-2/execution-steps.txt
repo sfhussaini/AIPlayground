@@ -1,0 +1,14 @@
+set STORY_SHORT_NAME="the-urge"
+set MODE="explicit"
+
+.\.venv\Scripts\python.exe -m story_video_pipeline parse-story --story-short-name the-urge --rating nsfw
+.\.venv\Scripts\python.exe -m story_video_pipeline scenes --story-short-name the-urge --rating nsfw --mode explicit
+.\.venv\Scripts\python.exe -m story_video_pipeline scene-beats --story-short-name the-urge --rating nsfw --mode explicit
+.\.venv\Scripts\python.exe -m story_video_pipeline coverage-segments --story-short-name the-urge --mode explicit
+.\.venv\Scripts\python.exe -m story_video_pipeline rag-prep --story-short-name the-urge --rating nsfw --mode explicit
+
+.\.venv\Scripts\python.exe -m story_video_pipeline.rag.ingest_by_llm --short-story-name the-urge --rating nsfw --mode explicit
+
+.\.venv\Scripts\python.exe -m story_video_pipeline h3-render-plan --story-short-name the-urge
+.\.venv\Scripts\python.exe -m story_video_pipeline h3-prompts --story-short-name the-urge --rating nsfw --mode explicit
+.\.venv\Scripts\python.exe comfy-h3-prompts.py --story-short-name the-urge

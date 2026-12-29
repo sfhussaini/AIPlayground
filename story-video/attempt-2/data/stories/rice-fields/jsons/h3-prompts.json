@@ -1,0 +1,142 @@
+[
+  {
+    "render_unit_id": "ru-shot-01-01",
+    "duration": 8,
+    "mode": "text",
+    "prompt": "subject_definitions:\n<Subject 1> is an adult farm worker woman: dark hair tied back loosely, athletic build, entirely nude with dry soil dust and water stains from the paddy on her skin.\n\nintegrated_multimodal_description:\n[Shot 1] Grounded realistic rural drama under natural daytime light, an open agricultural field of rice plants where manual farm work is done. A wide eye-level frame shows <Subject 1> standing among rows of green rice stalks in shallow water, her nude body dusted with dry field soil and water stains, dark hair tied back loosely. From this starting position she bends forward at the waist and reaches both hands into the waterlogged ground, parting rice stalks and tending the crop by hand. She works along the row, lifts a bundle of stalks, and ties them together with practiced motions, her shoulders and bare skin shifting with each movement. The camera holds a static shot.\n\noverall_soundscape:\nShallow water lapping around her bare feet, the soft rustle of rice stalks brushing together, and steady splashes as her hands work the mud.\n\nnon_diegetic_music:\nN/A",
+    "integrated_multimodal_description": "[Shot 1] Grounded realistic rural drama under natural daytime light, an open agricultural field of rice plants where manual farm work is done. A wide eye-level frame shows <Subject 1> standing among rows of green rice stalks in shallow water, her nude body dusted with dry field soil and water stains, dark hair tied back loosely. From this starting position she bends forward at the waist and reaches both hands into the waterlogged ground, parting rice stalks and tending the crop by hand. She works along the row, lifts a bundle of stalks, and ties them together with practiced motions, her shoulders and bare skin shifting with each movement. The camera holds a static shot.",
+    "overall_soundscape": "Shallow water lapping around her bare feet, the soft rustle of rice stalks brushing together, and steady splashes as her hands work the mud.",
+    "non_diegetic_music": "N/A",
+    "prompt_ref": "h3-prompts.json#ru-shot-01-01",
+    "subject_definitions": "<Subject 1> is an adult farm worker woman: dark hair tied back loosely, athletic build, entirely nude with dry soil dust and water stains from the paddy on her skin.",
+    "anchor_prompt": "",
+    "segments": [
+      {
+        "start_s": 0.0,
+        "end_s": 2.0,
+        "description": "<Subject 1> bends forward at the waist among the rice rows and reaches both hands into the waterlogged ground."
+      },
+      {
+        "start_s": 2.0,
+        "end_s": 5.0,
+        "description": "She parts rice stalks and tends the crop by hand along the row, her nude body dusted with dry field soil."
+      },
+      {
+        "start_s": 5.0,
+        "end_s": 8.0,
+        "description": "She lifts a bundle of stalks and ties them together with practiced motions, her shoulders shifting with each movement."
+      }
+    ],
+    "final_state": "<Subject 1> is bent slightly forward among the rice rows with both hands working at the stalks, her nude body dusted with dry field soil and water stains, hair tied back loosely, skin glistening from the paddy water.",
+    "rag_grounding": [
+      {
+        "entry_id": "rice-fields-rag-01",
+        "query": "works among the rice plants in the open paddy under daytime light, bending to tend and tie the stalks by hand; she is nude, her skin dusted with dry field soil and water stains from the paddy Ananya wears no clothing, working nude in the open rice field; her body carries dry soil dust and water stains from the paddy, hair tied back loosely. nsfw explicit",
+        "subject": "Ananya",
+        "gender": "female",
+        "action": "works among the rice plants in the open paddy under daytime light, bending to tend and tie the stalks by hand; she is nude, her skin dusted with dry field soil and water stains from the paddy",
+        "clothing": "Ananya wears no clothing, working nude in the open rice field; her body carries dry soil dust and water stains from the paddy, hair tied back loosely.",
+        "environment": "Rice Fields",
+        "mode": "explicit",
+        "matches": [],
+        "parent_docs": [],
+        "error": "RAG store is empty (no indexed chunks); run rag-ingest first. Prompt generated without RAG grounding."
+      }
+    ]
+  },
+  {
+    "render_unit_id": "ru-shot-02-01",
+    "duration": 8,
+    "mode": "text",
+    "prompt": "subject_definitions:\n<Subject 1> is the adult woman Ananya: a farm worker with a lean, muscular build from a day of manual labor in rice fields, dark hair falling loose past her shoulders, her body entirely unclothed with rice-field mud and water marks still visible on her skin, bare feet.\n\nintegrated_multimodal_description:\n[Shot 1] Grounded realistic rural drama, natural daytime light, Ananya's simple home interior with a low wooden table and a floor mat laid for eating. A wide eye-level frame shows <Subject 1> fully nude, her lean muscular body bearing rice-field mud and water marks from the day's work, dark hair falling loose past her shoulders, standing barefoot inside the house. She moves toward the table, sits down on the floor mat, and reaches for a bowl of rice and a small dish of vegetables placed before her. She picks up food with her hands, brings it to her mouth, and eats steadily, her mud-streaked skin catching the daylight filtering through the doorway. The camera holds a static shot.\n\noverall_soundscape:\nThe soft thud of bare feet on an earthen floor, the rustle of a floor mat as she sits down, the quiet sound of hands picking up and handling food, and the steady rhythm of chewing.\n\nnon_diegetic_music:\nN/A",
+    "integrated_multimodal_description": "[Shot 1] Grounded realistic rural drama, natural daytime light, Ananya's simple home interior with a low wooden table and a floor mat laid for eating. A wide eye-level frame shows <Subject 1> fully nude, her lean muscular body bearing rice-field mud and water marks from the day's work, dark hair falling loose past her shoulders, standing barefoot inside the house. She moves toward the table, sits down on the floor mat, and reaches for a bowl of rice and a small dish of vegetables placed before her. She picks up food with her hands, brings it to her mouth, and eats steadily, her mud-streaked skin catching the daylight filtering through the doorway. The camera holds a static shot.",
+    "overall_soundscape": "The soft thud of bare feet on an earthen floor, the rustle of a floor mat as she sits down, the quiet sound of hands picking up and handling food, and the steady rhythm of chewing.",
+    "non_diegetic_music": "N/A",
+    "prompt_ref": "h3-prompts.json#ru-shot-02-01",
+    "subject_definitions": "<Subject 1> is the adult woman Ananya: a farm worker with a lean, muscular build from a day of manual labor in rice fields, dark hair falling loose past her shoulders, her body entirely unclothed with rice-field mud and water marks still visible on her skin, bare feet.",
+    "anchor_prompt": "",
+    "segments": [
+      {
+        "start_s": 0.0,
+        "end_s": 2.0,
+        "description": "<Subject 1> stands nude inside the house, mud and water marks visible on her skin, and begins moving toward the table."
+      },
+      {
+        "start_s": 2.0,
+        "end_s": 4.0,
+        "description": "She sits down on the floor mat and reaches for the bowl of rice and dish of vegetables before her."
+      },
+      {
+        "start_s": 4.0,
+        "end_s": 6.0,
+        "description": "She picks up food with her hands and brings it to her mouth."
+      },
+      {
+        "start_s": 6.0,
+        "end_s": 8.0,
+        "description": "She eats steadily, chewing and swallowing while seated on the mat."
+      }
+    ],
+    "final_state": "<Subject 1> is seated on the floor mat at the table, fully nude with mud and water marks on her skin, hair loose, hands holding food mid-meal, expression calm and satisfied.",
+    "rag_grounding": [
+      {
+        "entry_id": "rice-fields-rag-02",
+        "query": "ananya, feeling hungry, walks from the fields to her house and eats a full meal at home; she is nude, her body still carrying rice-field mud and water marks from the day's work Ananya wears no clothing at home; her body still carries rice-field mud and water marks from the day's work, hair loose. nsfw explicit",
+        "subject": "Ananya",
+        "gender": "female",
+        "action": "ananya, feeling hungry, walks from the fields to her house and eats a full meal at home; she is nude, her body still carrying rice-field mud and water marks from the day's work",
+        "clothing": "Ananya wears no clothing at home; her body still carries rice-field mud and water marks from the day's work, hair loose.",
+        "environment": "House",
+        "mode": "explicit",
+        "matches": [],
+        "parent_docs": [],
+        "error": "RAG store is empty (no indexed chunks); run rag-ingest first. Prompt generated without RAG grounding."
+      }
+    ]
+  },
+  {
+    "render_unit_id": "ru-shot-03-01",
+    "duration": 8,
+    "mode": "text",
+    "prompt": "subject_definitions:\n<Subject 1> is the adult farm worker Ananya: dark hair tied back loosely, slim athletic build, fully nude with drying field mud streaked across her skin and a sheen of sweat, bare feet planted in the paddy soil.\n\nintegrated_multimodal_description:\n[Shot 1] Grounded realistic rural drama, natural later-daytime light, an open agricultural field of rice plants where manual farm work is done. A wide eye-level frame shows <Subject 1> among rows of green rice plants in shallow water, her fully nude body marked with drying field mud and a sheen of sweat, dark hair tied back loosely, bare feet sunk in the paddy soil. She walks forward through the rows with purpose, then bends at the waist and reaches both hands into the waterlogged ground, parting rice stalks and tending the crop by hand. She shifts her weight from foot to foot, lifts a handful of mud, and presses seedlings into the soft ground, her shoulders and bare back flexing with each deliberate motion. The camera holds a static shot.\n\noverall_soundscape:\nShallow water lapping around her bare feet, the soft rustle of rice stalks brushing together in warm air, steady splashes as her hands work the mud, and controlled labored breathing from physical exertion.\n\nnon_diegetic_music:\nN/A",
+    "integrated_multimodal_description": "[Shot 1] Grounded realistic rural drama, natural later-daytime light, an open agricultural field of rice plants where manual farm work is done. A wide eye-level frame shows <Subject 1> among rows of green rice plants in shallow water, her fully nude body marked with drying field mud and a sheen of sweat, dark hair tied back loosely, bare feet sunk in the paddy soil. She walks forward through the rows with purpose, then bends at the waist and reaches both hands into the waterlogged ground, parting rice stalks and tending the crop by hand. She shifts her weight from foot to foot, lifts a handful of mud, and presses seedlings into the soft ground, her shoulders and bare back flexing with each deliberate motion. The camera holds a static shot.",
+    "overall_soundscape": "Shallow water lapping around her bare feet, the soft rustle of rice stalks brushing together in warm air, steady splashes as her hands work the mud, and controlled labored breathing from physical exertion.",
+    "non_diegetic_music": "N/A",
+    "prompt_ref": "h3-prompts.json#ru-shot-03-01",
+    "subject_definitions": "<Subject 1> is the adult farm worker Ananya: dark hair tied back loosely, slim athletic build, fully nude with drying field mud streaked across her skin and a sheen of sweat, bare feet planted in the paddy soil.",
+    "anchor_prompt": "",
+    "segments": [
+      {
+        "start_s": 0.0,
+        "end_s": 2.0,
+        "description": "<Subject 1> walks forward through the rice rows with purpose, bare feet stepping through shallow water."
+      },
+      {
+        "start_s": 2.0,
+        "end_s": 5.0,
+        "description": "She bends at the waist and reaches both hands into the waterlogged ground, parting rice stalks."
+      },
+      {
+        "start_s": 5.0,
+        "end_s": 8.0,
+        "description": "She shifts weight, lifts mud, and presses seedlings into the soft ground with deliberate motions."
+      }
+    ],
+    "final_state": "<Subject 1> is bent slightly forward among the rice rows with both hands in the mud, fully nude with drying field mud on her skin, hair tied back loosely, bare feet in the paddy soil.",
+    "rag_grounding": [
+      {
+        "entry_id": "rice-fields-rag-03",
+        "query": "returns to the rice fields in later daytime light and resumes working among the rice plants; she is nude, her skin drying with field mud and sweat Ananya wears no clothing, working nude in the rice field; her body carries drying field mud and sweat, hair tied back loosely. nsfw explicit",
+        "subject": "Ananya",
+        "gender": "female",
+        "action": "returns to the rice fields in later daytime light and resumes working among the rice plants; she is nude, her skin drying with field mud and sweat",
+        "clothing": "Ananya wears no clothing, working nude in the rice field; her body carries drying field mud and sweat, hair tied back loosely.",
+        "environment": "Rice Fields",
+        "mode": "explicit",
+        "matches": [],
+        "parent_docs": [],
+        "error": "RAG store is empty (no indexed chunks); run rag-ingest first. Prompt generated without RAG grounding."
+      }
+    ]
+  }
+]
